@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, sans-serif;
+  color: #333333;
+  background: #faf9f6;
+}
+
+body {
+  margin: 0;
+  background: #faf9f6;
+}
+
+.hero-fade {
+  position: absolute;
+  inset: auto 0 0;
+  height: 28%;
+  background: linear-gradient(to bottom, transparent 25%, #faf9f6 100%);
+}
+
+.image-fade-frame {
+  -webkit-mask-image: radial-gradient(circle, #000 62%, transparent 100%);
+  mask-image: radial-gradient(circle, #000 62%, transparent 100%);
+  filter: drop-shadow(0 20px 40px rgba(20, 20, 20, 0.16));
+}
+
+.rose {
+  pointer-events: none;
+  position: absolute;
+  opacity: 0.42;
+}
+
+.rose-top-right {
+  right: -2.5rem;
+  top: -1rem;
+  width: clamp(8rem, 22vw, 14rem);
+}
+
+.rose-left {
+  left: -2.2rem;
+  top: 24%;
+  width: clamp(8rem, 21vw, 13rem);
+}
+
+.rose-right-bottom {
+  right: -2rem;
+  top: 4rem;
+  width: clamp(6rem, 15vw, 11rem);
+}
+
+.action-button {
+  border: 1px solid rgba(79, 91, 74, 0.72);
+  color: #4f5b4a;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  letter-spacing: 0.18em;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 250ms ease;
+}
+
+.action-button:hover {
+  background: rgba(79, 91, 74, 0.08);
+}
